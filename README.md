@@ -34,6 +34,7 @@ Smargon AA, Madrigal AA, Yee BA, Dong KD, Mueller JR, Yeo GW.
 | `07_chipseq_GSE55887/correlate_created_bedgraphs_with_GEO.ipynb` | `bigWigCorrelate` of locally mapped coverage against the GEO tracks | mapping QC |
 | `08_guideseq_SRP050338/manual_pipeline.ipynb` | GUIDE-seq read alignment with BWA 0.7.17 to hg38 using the tsailabSJ `guideseq` modules, then off-target site identification | Supplementary Fig. 8 |
 | `08_guideseq_SRP050338/run_cutadapt.sh`, `rnaseq.yaml` | adapter trimming and an alternative STAR alignment of the same FASTQs | Supplementary Fig. 8 (supporting) |
+| `08_guideseq_SRP050338/run_binReads.sh`, `barcode-run_cutadapt.sh` | GUIDE-seq demultiplexing: bins the trimmed SRP050338 reads by p5/p7 barcode, then trims the demultiplexed FASTQs (`-u -50`). Drivers only; they call the third-party GUIDEseq scripts `binReads.sh` (which runs `getBarcode.pl` and `getUsedBarcodes.R`), from the same package as `getUmi.pl`, none of which are included | Supplementary Fig. 8 (supporting) |
 | `09_methods_checks/Check_fig3a.ipynb` | Re-implements the Methods for C-to-U edit sites per gene from Grünewald Supplementary Tables 11–13 (GENCODE v29), eCLIP vs non-eCLIP genes | Fig. 3a (probable) |
 | `09_methods_checks/Check_fig3b.ipynb` | Re-implements the maximum single-base ChIP-seq coverage per gene and the TPM comparison | Fig. 3b / Supplementary Fig. 9 (probable) |
 
