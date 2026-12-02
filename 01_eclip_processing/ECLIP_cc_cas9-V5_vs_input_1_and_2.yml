@@ -1,0 +1,57 @@
+#!/usr/bin/env eCLIP_singleend_nostats
+
+### eCLIP_singleend ###
+### wf_get_peaks_scatter_se.cwl ###
+
+dataset: CC_200228
+
+species: GRCh38
+
+chrom_sizes:
+  class: File
+  path: /projects/ps-yeolab3/bay001/annotations/hg38/hg38.chrom.sizes
+
+speciesGenomeDir:
+  class: Directory
+  path: /projects/ps-yeolab3/bay001/annotations/hg38/star_2_4_0i_gencode29_sjdb
+
+repeatElementGenomeDir:
+  class: Directory
+  path: /projects/ps-yeolab4/software/eclip/0.2.2/examples/inputs/hg_repbase_starindex
+
+samples:
+  -
+    - ip_read:
+      name: 1P_IP
+      read1:
+        class: File
+        path: /projects/ps-yeolab4/seqdata/20200122_clips_aaron_sebastian/igm-storage2.ucsd.edu/200115_K00180_0939_AHFMNNBBXY_SR75_Combo/V5_CAS9_1P_S2_L001_R1_001.fastq.gz
+      adapters:
+        class: File
+        path: /projects/ps-yeolab4/software/eclip/0.4.0/examples/inputs/InvRNA1_adapters.fasta
+
+    - input_read:
+      name: 1N_input
+      read1:
+        class: File
+        path: /projects/ps-yeolab4/seqdata/20200122_clips_aaron_sebastian/igm-storage2.ucsd.edu/200115_K00180_0939_AHFMNNBBXY_SR75_Combo/V5_CAS9_1N_S1_L001_R1_001.fastq.gz
+      adapters:
+        class: File
+        path: /projects/ps-yeolab4/software/eclip/0.4.0/examples/inputs/InvRiL19_adapters.fasta
+  -
+    - name: 2P_IP
+      read1:
+        class: File
+        path: /projects/ps-yeolab4/seqdata/20200228_encore_kris/igm-storage2.ucsd.edu/200226_K00180_0951_AHGHJFBBXY_SR75_Combo/Assa_2P_S61_L005_R1_001.fastq.gz
+      adapters:
+        class: File
+        path: /projects/ps-yeolab4/software/eclip/0.4.0/examples/inputs/InvRNA1_adapters.fasta
+
+    - input_read:
+      name: 2N_input
+      read1:
+        class: File
+        path: /projects/ps-yeolab4/seqdata/20200228_encore_kris/igm-storage2.ucsd.edu/200226_K00180_0951_AHGHJFBBXY_SR75_Combo/Assa_2N_S60_L005_R1_001.fastq.gz
+      adapters:
+        class: File
+        path: /projects/ps-yeolab4/software/eclip/0.4.0/examples/inputs/InvRiL19_adapters.fasta

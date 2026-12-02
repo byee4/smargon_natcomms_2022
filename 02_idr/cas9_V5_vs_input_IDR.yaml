@@ -1,0 +1,35 @@
+#!/usr/bin/env eCLIP_full_IDR_pipeline_2inputs_scatter
+###############################################################################
+# Collaborator Name  : Aaron Smargon
+#
+# Experiment Title   : cc_cas9-V5 vs inputs
+#
+# Cell Line / Tissue : 
+#
+# Sample Specs       : IDR!
+#
+# Batch              : vs input
+#
+###############################################################################
+samples:
+- - input_bam:
+      class: File
+      path: /home/bay001/projects/aaron_cas9_20190529/temporary_data/eCLIP_20200309/ECLIP_cc_cas9-V5_vs_input_1_and_2/results/CC_200228.1N_input.umi.r1.fq.genome-mappedSoSo.rmDupSo.bam
+    ip_bam:
+      class: File
+      path: /home/bay001/projects/aaron_cas9_20190529/temporary_data/eCLIP_20200309/ECLIP_cc_cas9-V5_vs_input_1_and_2/results/CC_200228.1P_IP.umi.r1.fq.genome-mappedSoSo.rmDupSo.bam
+    name: 1P_vs_1N
+    peak_clusters:
+      class: File
+      path: /home/bay001/projects/aaron_cas9_20190529/temporary_data/eCLIP_20200309/ECLIP_cc_cas9-V5_vs_input_1_and_2/results/CC_200228.1P_IP.umi.r1.fq.genome-mappedSoSo.rmDupSo.peakClusters.bed
+  - input_bam:
+      class: File
+      path: /home/bay001/projects/aaron_cas9_20190529/temporary_data/eCLIP_20200309/ECLIP_cc_cas9-V5_vs_input_1_and_2/results/CC_200228.2N_input.umi.r1.fq.genome-mappedSoSo.rmDupSo.bam
+    ip_bam:
+      class: File
+      path: /home/bay001/projects/aaron_cas9_20190529/temporary_data/eCLIP_20200309/ECLIP_cc_cas9-V5_vs_input_1_and_2/results/CC_200228.2P_IP.umi.r1.fq.genome-mappedSoSo.rmDupSo.bam
+    name: 2P_vs_2N
+    peak_clusters:
+      class: File
+      path: /home/bay001/projects/aaron_cas9_20190529/temporary_data/eCLIP_20200309/ECLIP_cc_cas9-V5_vs_input_1_and_2/results/CC_200228.2P_IP.umi.r1.fq.genome-mappedSoSo.rmDupSo.peakClusters.bed
+species: GRCh38

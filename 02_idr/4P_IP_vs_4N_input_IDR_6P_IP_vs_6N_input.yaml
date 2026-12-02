@@ -1,0 +1,25 @@
+#!/usr/bin/env eCLIP_full_IDR_pipeline_2inputs_scatter
+
+species: GRCh38
+samples:
+  - 
+    - name: 4P_IP_vs_4N_input
+      ip_bam: 
+        class: File
+        path: /home/bay001/projects/aaron_cas9_20190529/permanent_data/eCLIP_20200619/ECLIP_cc_cas9-FLAG_V5_vs_input/results/CC_200130.4P_IP.umi.r1.fq.genome-mappedSoSo.rmDupSo.bam
+      input_bam:
+        class: File
+        path: /home/bay001/projects/aaron_cas9_20190529/permanent_data/eCLIP_20200619/ECLIP_cc_cas9-FLAG_V5_vs_input/results/CC_200130.4N_input.umi.r1.fq.genome-mappedSoSo.rmDupSo.bam
+      peak_clusters:
+        class: File
+        path: /home/bay001/projects/aaron_cas9_20190529/permanent_data/eCLIP_20200619/ECLIP_cc_cas9-FLAG_V5_vs_input/results/CC_200130.4P_IP.umi.r1.fq.genome-mappedSoSo.rmDupSo.peakClusters.normed.compressed.bed
+    - name: 6P_IP_vs_6N_input
+      ip_bam: 
+        class: File
+        path: /home/bay001/projects/aaron_cas9_20190529/permanent_data/eCLIP_20200619/ECLIP_cc_cas9-FLAG_V5_vs_input/results/CC_200130.6P_IP.umi.r1.fq.genome-mappedSoSo.rmDupSo.bam
+      input_bam:
+        class: File
+        path: /home/bay001/projects/aaron_cas9_20190529/permanent_data/eCLIP_20200619/ECLIP_cc_cas9-FLAG_V5_vs_input/results/CC_200130.6N_input.umi.r1.fq.genome-mappedSoSo.rmDupSo.bam
+      peak_clusters:
+        class: File
+        path: /home/bay001/projects/aaron_cas9_20190529/permanent_data/eCLIP_20200619/ECLIP_cc_cas9-FLAG_V5_vs_input/results/CC_200130.6P_IP.umi.r1.fq.genome-mappedSoSo.rmDupSo.peakClusters.normed.compressed.bed

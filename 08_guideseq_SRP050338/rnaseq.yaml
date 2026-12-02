@@ -1,0 +1,57 @@
+#!/usr/bin/env RNASEQ_pairedend
+
+species: hg38
+
+speciesChromSizes:
+  class: File
+  path: /projects/ps-yeolab3/bay001/annotations/hg38/star_2_4_0i_gencode29_sjdb/chrNameLength.txt
+
+speciesGenomeDir:
+  class: Directory
+  path: /projects/ps-yeolab3/bay001/annotations/hg38/star_2_4_0i_gencode29_sjdb/
+
+repeatElementGenomeDir:
+  class: Directory
+  path: /projects/ps-yeolab4/software/rnaseq/0.0.4/examples/inputs/homo_sapiens_repbase_v2
+
+b_adapters:
+  class: File
+  path: /home/bay001/projects/aaron_cas9_20190529/permanent_data/SUPPLEMENTAL_guideseq/adapters.fasta
+
+reads:
+  - name: SRR1695640
+    read1:
+      class: File
+      path: /home/bay001/projects/aaron_cas9_20190529/permanent_data/SUPPLEMENTAL_guideseq/20210210_fastq_files_Cas9_cut_sites/SRR1695640.1_1.fastq.gz
+    read2:
+      class: File
+      path: /home/bay001/projects/aaron_cas9_20190529/permanent_data/SUPPLEMENTAL_guideseq/20210210_fastq_files_Cas9_cut_sites/SRR1695640.1_2.fastq.gz
+  - name: SRR1695641
+    read1:
+      class: File
+      path: /home/bay001/projects/aaron_cas9_20190529/permanent_data/SUPPLEMENTAL_guideseq/20210210_fastq_files_Cas9_cut_sites/SRR1695641.1_1.fastq.gz
+    read2:
+      class: File
+      path: /home/bay001/projects/aaron_cas9_20190529/permanent_data/SUPPLEMENTAL_guideseq/20210210_fastq_files_Cas9_cut_sites/SRR1695641.1_2.fastq.gz
+  - name: SRR1695642
+    read1:
+      class: File
+      path: /home/bay001/projects/aaron_cas9_20190529/permanent_data/SUPPLEMENTAL_guideseq/20210210_fastq_files_Cas9_cut_sites/SRR1695642.1_1.fastq.gz
+    read2:
+      class: File
+      path: /home/bay001/projects/aaron_cas9_20190529/permanent_data/SUPPLEMENTAL_guideseq/20210210_fastq_files_Cas9_cut_sites/SRR1695642.1_2.fastq.gz
+  - name: SRR1695643
+    read1:
+      class: File
+      path: /home/bay001/projects/aaron_cas9_20190529/permanent_data/SUPPLEMENTAL_guideseq/20210210_fastq_files_Cas9_cut_sites/SRR1695643.1_1.fastq.gz
+    read2:
+      class: File
+      path: /home/bay001/projects/aaron_cas9_20190529/permanent_data/SUPPLEMENTAL_guideseq/20210210_fastq_files_Cas9_cut_sites/SRR1695643.1_2.fastq.gz
+  - name: SRR1695644
+    read1:
+      class: File
+      path: /home/bay001/projects/aaron_cas9_20190529/permanent_data/SUPPLEMENTAL_guideseq/20210210_fastq_files_Cas9_cut_sites/SRR1695644.1_1.fastq.gz
+    read2:
+      class: File
+      path: /home/bay001/projects/aaron_cas9_20190529/permanent_data/SUPPLEMENTAL_guideseq/20210210_fastq_files_Cas9_cut_sites/SRR1695644.1_2.fastq.gz
+direction: r
